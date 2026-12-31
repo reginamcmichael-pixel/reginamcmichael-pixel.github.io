@@ -6,11 +6,13 @@
 <title>Regina McMichael</title>
 <style>
   :root {
-    --ink: #222222;
-    --muted: #58585A;
+    --ink: #1A1A1A;
+    --muted: #4A4A4C;
     --purple: #4A1F70;
+    --purple-deep: #35134F;
     --red: #C4161C;
     --bg: #FFFFFF;
+    --bg-soft: #F7F5FA;
     --line: #DDDDDD;
   }
 
@@ -21,101 +23,307 @@
     font-family: Arial, Helvetica, sans-serif;
     color: var(--ink);
     background: var(--bg);
-    line-height: 1.6;
+    line-height: 1.65;
   }
 
   .wrap {
-    max-width: 720px;
+    max-width: 880px;
     margin: 0 auto;
-    padding: 64px 24px 80px;
+    padding: 0 24px;
   }
 
-  .header {
+  /* Hero */
+  .hero {
+    background: var(--purple);
+    color: #FFFFFF;
+    padding: 56px 0 48px;
+  }
+
+  .hero .wrap {
     display: flex;
     align-items: center;
-    gap: 28px;
-    margin-bottom: 40px;
+    gap: 32px;
   }
 
-  .header img {
-    width: 128px;
-    height: 128px;
+  .hero img {
+    width: 150px;
+    height: 150px;
     border-radius: 50%;
     object-fit: cover;
     flex-shrink: 0;
+    border: 4px solid rgba(255,255,255,0.25);
   }
 
-  h1 {
+  .hero h1 {
     margin: 0 0 6px;
-    font-size: 32px;
+    font-size: 34px;
     font-weight: 700;
-    color: var(--purple);
+    color: #FFFFFF;
   }
 
-  .title {
-    margin: 0;
-    color: var(--muted);
-    font-size: 17px;
+  .hero .title {
+    margin: 0 0 4px;
+    font-size: 18px;
+    color: #E7DEF1;
   }
 
-  .contact {
-    margin-top: 10px;
+  .hero .tagline {
+    margin: 10px 0 0;
+    font-size: 16px;
+    color: #F3EEF8;
+    font-style: italic;
+  }
+
+  .hero .contact {
+    margin-top: 14px;
     font-size: 15px;
   }
 
-  .contact a {
-    color: var(--red);
+  .hero .contact a {
+    color: #FFFFFF;
     text-decoration: none;
+    font-weight: bold;
   }
 
-  .contact a:hover {
+  .hero .contact a:hover {
     text-decoration: underline;
   }
 
-  .contact .sep {
-    color: var(--line);
+  .hero .contact .sep {
+    color: rgba(255,255,255,0.5);
     margin: 0 8px;
   }
 
-  hr {
-    border: none;
-    border-top: 1px solid var(--line);
-    margin: 32px 0;
+  /* Stats bar */
+  .stats {
+    background: var(--purple-deep);
+    color: #FFFFFF;
+    padding: 20px 0;
   }
 
-  ul {
+  .stats .wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px;
+    text-align: center;
+  }
+
+  .stats .stat {
+    flex: 1;
+    min-width: 140px;
+  }
+
+  .stats .stat .num {
+    font-size: 24px;
+    font-weight: 700;
+    display: block;
+  }
+
+  .stats .stat .label {
+    font-size: 13px;
+    color: #DCD1E8;
+  }
+
+  /* Section generic */
+  section {
+    padding: 48px 0;
+  }
+
+  section.alt {
+    background: var(--bg-soft);
+  }
+
+  h2.section-title {
+    font-size: 24px;
+    color: var(--purple);
+    margin: 0 0 24px;
+  }
+
+  p {
+    margin: 0 0 16px;
+  }
+
+  /* About */
+  .about p {
+    font-size: 16px;
+    max-width: 760px;
+  }
+
+  /* Areas grid */
+  .areas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .area-card {
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--red);
+    border-radius: 4px;
+    padding: 20px 22px;
+    background: #FFFFFF;
+  }
+
+  .area-card h3 {
+    margin: 0 0 8px;
+    font-size: 17px;
+    color: var(--purple);
+  }
+
+  .area-card p {
     margin: 0;
-    padding-left: 20px;
-  }
-
-  li {
-    margin-bottom: 16px;
-  }
-
-  li strong {
+    font-size: 15px;
     color: var(--ink);
   }
 
-  @media (max-width: 480px) {
-    .header {
+  /* Programs list */
+  .programs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 32px;
+  }
+
+  .program {
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .program h3 {
+    margin: 0 0 6px;
+    font-size: 16px;
+    color: var(--ink);
+  }
+
+  .program p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  /* Timeline */
+  .timeline .job {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 22px;
+  }
+
+  .timeline .dates {
+    flex: 0 0 140px;
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: bold;
+  }
+
+  .timeline .job-body h3 {
+    margin: 0 0 4px;
+    font-size: 16px;
+    color: var(--ink);
+  }
+
+  .timeline .job-body .org {
+    font-size: 14px;
+    color: var(--purple);
+    font-weight: bold;
+    margin-bottom: 6px;
+    display: block;
+  }
+
+  .timeline .job-body p {
+    margin: 0;
+    font-size: 14px;
+  }
+
+  /* Testimonials */
+  .testimonials {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+  }
+
+  .testimonial {
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 20px;
+    font-size: 14px;
+  }
+
+  .testimonial p.quote {
+    margin: 0 0 12px;
+    font-style: italic;
+  }
+
+  .testimonial p.attr {
+    margin: 0;
+    font-size: 13px;
+    color: var(--muted);
+    font-weight: bold;
+  }
+
+  /* Clients */
+  .clients h3 {
+    font-size: 14px;
+    color: var(--purple);
+    margin: 20px 0 8px;
+  }
+
+  .clients p {
+    font-size: 14px;
+    margin: 0 0 4px;
+    color: var(--ink);
+  }
+
+  /* Footer */
+  footer {
+    background: var(--purple);
+    color: #FFFFFF;
+    padding: 36px 0;
+    text-align: center;
+  }
+
+  footer p {
+    margin: 0 0 6px;
+    font-size: 14px;
+  }
+
+  footer a {
+    color: #FFFFFF;
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  footer a:hover {
+    text-decoration: underline;
+  }
+
+  @media (max-width: 680px) {
+    .hero .wrap {
       flex-direction: column;
       align-items: flex-start;
       text-align: left;
     }
-    .header img {
-      width: 100px;
-      height: 100px;
+    .areas,
+    .programs,
+    .testimonials {
+      grid-template-columns: 1fr;
+    }
+    .timeline .job {
+      flex-direction: column;
+      gap: 4px;
     }
   }
 </style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="header">
+
+  <div class="hero">
+    <div class="wrap">
       <img src="Regina%20McMichael%20CSP%20CET%20nov%202018.jpg" alt="Regina McMichael">
       <div>
         <h1>Regina McMichael</h1>
-        <p class="title">President, The Learning Factory</p>
+        <p class="title">President, The Learning Factory &bull; CSP, CIT, CSP (Certified Speaking Professional)</p>
+        <p class="tagline">Making safety human, not just compliant.</p>
         <p class="contact">
           <a href="tel:+18646074133">864-607-4133</a>
           <span class="sep">&bull;</span>
@@ -123,26 +331,183 @@
         </p>
       </div>
     </div>
-
-    <hr>
-
-    <ul>
-      <li>
-        <strong>Training Development &amp; Delivery.</strong> Design and deliver instructor-led and virtual safety and leadership training for general contractors, subcontractors, and trade associations, aligned to IACET standards and ANSI/ASSP Z490.1; author of <em>The Safety Training Ninja&copy;</em> and more than 100 published articles, manuals, and video-based learning products.
-      </li>
-      <li>
-        <strong>Safety Culture Analysis &amp; Improvement.</strong> Assess client safety cultures and guide the shift from compliance-driven programs to human performance&ndash;based systems; built &ldquo;People Not Policy,&rdquo; a program helping construction supers, PMs, foremen, and crews replace blame-based responses with systems thinking, and coach investigation teams toward HOP-based analysis.
-      </li>
-      <li>
-        <strong>Inspirational Speaking.</strong> Deliver keynote and seminar programs for national conferences including the National Safety Council and ASSP, translating personal and field experience into practical, human-centered safety messaging; sessions recognized among NSC&rsquo;s Top Ten.
-      </li>
-      <li>
-        <strong>AI for Safety Professionals.</strong> Develop and deliver AI-literacy training for the safety profession &mdash; practical prompting frameworks, ethical-use guidance, and hands-on curriculum helping safety pros apply AI tools to their own work responsibly and effectively.
-      </li>
-      <li>
-        <strong>Coaching &amp; Mentoring.</strong> Coach safety professionals and supervisory staff on communication, influence, and leadership skills to build EHS credibility with senior leadership.
-      </li>
-    </ul>
   </div>
+
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat"><span class="num">35+</span><span class="label">Years in safety leadership</span></div>
+      <div class="stat"><span class="num">100+</span><span class="label">Published articles &amp; resources</span></div>
+      <div class="stat"><span class="num">NSC Top Ten</span><span class="label">Recognized conference sessions</span></div>
+      <div class="stat"><span class="num">Author</span><span class="label">The Safety Training Ninja&copy;</span></div>
+    </div>
+  </div>
+
+  <section class="about">
+    <div class="wrap">
+      <h2 class="section-title">About Regina</h2>
+      <p>
+        Regina is a nationally recognized safety speaker, trainer, and consultant whose energy, humor, and candor turn safety from a dry compliance exercise into a human issue people actually care about. Clients including L&rsquo;Or&eacute;al, General Motors, the National Safety Council, and the American Society of Safety Professionals bring her back conference after conference because she gives people a new perspective and skills they can use right away.
+      </p>
+      <p>
+        Her path into safety started with personal loss: after her husband died in a fall from a roof, she built a career around making sure other families don&rsquo;t face the same call. That story, combined with 35+ years guiding construction, industrial, and trade-association clients from compliance-driven programs toward human performance&ndash;based systems, is the foundation of everything she teaches.
+      </p>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2 class="section-title">What I do</h2>
+      <div class="areas">
+        <div class="area-card">
+          <h3>Training Development &amp; Delivery</h3>
+          <p>Design and deliver instructor-led and virtual safety and leadership training for general contractors, subcontractors, and trade associations, aligned to IACET standards and ANSI/ASSP Z490.1; author of <em>The Safety Training Ninja&copy;</em> and more than 100 published articles, manuals, and video-based learning products.</p>
+        </div>
+        <div class="area-card">
+          <h3>Safety Culture Analysis &amp; Improvement</h3>
+          <p>Assess client safety cultures and guide the shift from compliance-driven programs to human performance&ndash;based systems; built &ldquo;People Not Policy,&rdquo; a program helping construction supers, PMs, foremen, and crews replace blame-based responses with systems thinking, and coach investigation teams toward HOP-based analysis.</p>
+        </div>
+        <div class="area-card">
+          <h3>Inspirational Speaking</h3>
+          <p>Deliver keynote and seminar programs for national conferences including the National Safety Council and ASSP, translating personal and field experience into practical, human-centered safety messaging; sessions recognized among NSC&rsquo;s Top Ten.</p>
+        </div>
+        <div class="area-card">
+          <h3>AI for Safety Professionals</h3>
+          <p>Develop and deliver AI-literacy training for the safety profession &mdash; practical prompting frameworks, ethical-use guidance, and hands-on curriculum helping safety pros apply AI tools to their own work responsibly and effectively.</p>
+        </div>
+        <div class="area-card">
+          <h3>Coaching &amp; Mentoring</h3>
+          <p>Coach safety professionals and supervisory staff on communication, influence, and leadership skills to build EHS credibility with senior leadership, and help safety pros earn a seat at the C-suite table.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="section-title">Signature speaking &amp; training programs</h2>
+      <div class="programs">
+        <div class="program">
+          <h3>Inspiring Safety: Insights From the Wife Left Behind</h3>
+          <p>Regina&rsquo;s own story &mdash; from losing her husband to a fatal fall, to rebuilding a career around saving one life at a time &mdash; reignites why the work matters.</p>
+        </div>
+        <div class="program">
+          <h3>People Not Policy: When Compliance-Driven Safety Isn&rsquo;t Working</h3>
+          <p>Brings the humanity back into safety, moving teams from checklist culture to genuine care for one another.</p>
+        </div>
+        <div class="program">
+          <h3>The Safety Training Ninja&copy;</h3>
+          <p>Based on Regina&rsquo;s best-selling book; practical tools for training analysis, design, development, and delivery that learners actually remember.</p>
+        </div>
+        <div class="program">
+          <h3>Safety Training Ninja&copy; 2.0: Master of PowerPoint</h3>
+          <p>Hands-on tactics for building visually sharp, efficient training decks learners want to attend.</p>
+        </div>
+        <div class="program">
+          <h3>Getting a Seat at the C-Suite: What Every Safety Pro Should Know</h3>
+          <p>How to build the influence and credibility it takes to get senior leadership backing for safety initiatives.</p>
+        </div>
+        <div class="program">
+          <h3>Improving Your Leadership: Effective Communication &amp; Influence</h3>
+          <p>Team dynamics, verbal and body-language skills, and influence techniques that turn safety leaders into safety motivators.</p>
+        </div>
+        <div class="program">
+          <h3>Communications Karma: You Get What You Give</h3>
+          <p>How tone, body language, and listening habits set the safety culture for an entire organization.</p>
+        </div>
+        <div class="program">
+          <h3>Coaching: The Secret Power of Safety Leaders</h3>
+          <p>Shifts safety pros from fixing problems themselves to coaching others to solve them &mdash; working smarter, not harder.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt timeline">
+    <div class="wrap">
+      <h2 class="section-title">Experience</h2>
+      <div class="job">
+        <div class="dates">Aug 2011 &ndash; Present</div>
+        <div class="job-body">
+          <h3>President</h3>
+          <span class="org">The Learning Factory, Inc.</span>
+          <p>Training development and delivery, safety culture analysis, inspirational speaking, AI-literacy training for safety professionals, and executive coaching &amp; mentoring for safety leaders nationwide.</p>
+        </div>
+      </div>
+      <div class="job">
+        <div class="dates">Apr 2004 &ndash; Aug 2011</div>
+        <div class="job-body">
+          <h3>Head of Customer Education &amp; Engagements</h3>
+          <span class="org">Zurich North America</span>
+          <p>Led customer education strategy for risk engineering, building and scaling training programs for Zurich&rsquo;s commercial insurance and construction-sector clients.</p>
+        </div>
+      </div>
+      <div class="job">
+        <div class="dates">Aug 1997 &ndash; Apr 2004</div>
+        <div class="job-body">
+          <h3>President</h3>
+          <span class="org">Aurus Safety Management</span>
+          <p>Safety management consulting and training services for construction and industrial clients.</p>
+        </div>
+      </div>
+      <div class="job">
+        <div class="dates">May 1993 &ndash; Oct 1997</div>
+        <div class="job-body">
+          <h3>Director of Safety &amp; Health Services</h3>
+          <span class="org">National Association of Home Builders (NAHB)</span>
+          <p>Directed safety and health programming for a national residential construction trade association, developing training and resources for builder members nationwide.</p>
+        </div>
+      </div>
+      <p style="margin-top: 20px; font-size: 14px;">
+        <strong>Education:</strong> B.S., Safety &amp; Risk Administration, Virginia Commonwealth University (magna cum laude) &nbsp;&bull;&nbsp;
+        <strong>Certifications:</strong> CSP, CIT, Certified Speaking Professional &nbsp;&bull;&nbsp;
+        <strong>Affiliations:</strong> Board of Certified Safety Professionals (Director, 2019&ndash;2023), ANSI/ASSP Z490 Committee &amp; Subgroup Z490.2, American Society of Safety Professionals, National Safety Council
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="section-title">What clients say</h2>
+      <div class="testimonials">
+        <div class="testimonial">
+          <p class="quote">&ldquo;She was all that they had described her to be: engaging, funny, relevant, informative and energetic&hellip; I would not hesitate to have Regina speak at another event and it is without reservation that I recommend her.&rdquo;</p>
+          <p class="attr">Health &amp; Safety Conference organizer</p>
+        </div>
+        <div class="testimonial">
+          <p class="quote">&ldquo;I have had the opportunity to listen to many speakers, and Regina McMichael is undoubtedly one of the best there is&hellip; I highly recommend Regina McMichael for anyone looking for an experienced and inspiring expert in the field of safety.&rdquo;</p>
+          <p class="attr">Findorff</p>
+        </div>
+        <div class="testimonial">
+          <p class="quote">&ldquo;Regina&rsquo;s enthusiasm, personable nature and ability to convey the importance of safety in a compelling and unique manner grabbed participants&rsquo; attention and ignited a new energy in the conference.&rdquo;</p>
+          <p class="attr">Chemours</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt clients">
+    <div class="wrap">
+      <h2 class="section-title">Trusted by</h2>
+      <h3>Associations &amp; conferences</h3>
+      <p>American Society of Safety Professionals &bull; National Safety Council &bull; Board of Certified Safety Professionals &bull; Associated General Contractors of America &bull; National Association of Home Builders &bull; National Lumber and Building Material Dealers Association &bull; Canadian Society of Safety Engineers &bull; World Safety Congress</p>
+      <h3>Corporate &amp; industrial</h3>
+      <p>L&rsquo;Or&eacute;al &bull; General Motors &bull; Chemours &bull; Findorff &bull; Structure Tone &bull; ConExpo &bull; AdvanSix &bull; Arkema &bull; Senior Aerospace</p>
+      <h3>Government &amp; education</h3>
+      <p>State of Virginia &bull; City of Fort Collins &bull; Clemson University &bull; Eastern Kentucky University &bull; Embry&ndash;Riddle Aeronautical University</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <p><strong>Regina McMichael, CSP, CIT, CSP</strong></p>
+      <p>President, The Learning Factory, Inc.</p>
+      <p>
+        <a href="tel:+18646074133">864-607-4133</a>
+        &nbsp;&bull;&nbsp;
+        <a href="mailto:regina.mcmichael@gmail.com">regina.mcmichael@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+
 </body>
 </html>
