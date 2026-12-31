@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regina McMichael</title>
+<style>
+  :root {
+    --ink: #222222;
+    --muted: #58585A;
+    --purple: #4A1F70;
+    --red: #C4161C;
+    --bg: #FFFFFF;
+    --line: #DDDDDD;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 64px 24px 80px;
+  }
+
+  .header {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin-bottom: 40px;
+  }
+
+  .header img {
+    width: 128px;
+    height: 128px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+
+  h1 {
+    margin: 0 0 6px;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--purple);
+  }
+
+  .title {
+    margin: 0;
+    color: var(--muted);
+    font-size: 17px;
+  }
+
+  .contact {
+    margin-top: 10px;
+    font-size: 15px;
+  }
+
+  .contact a {
+    color: var(--red);
+    text-decoration: none;
+  }
+
+  .contact a:hover {
+    text-decoration: underline;
+  }
+
+  .contact .sep {
+    color: var(--line);
+    margin: 0 8px;
+  }
+
+  hr {
+    border: none;
+    border-top: 1px solid var(--line);
+    margin: 32px 0;
+  }
+
+  ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 16px;
+  }
+
+  li strong {
+    color: var(--ink);
+  }
+
+  @media (max-width: 480px) {
+    .header {
+      flex-direction: column;
+      align-items: flex-start;
+      text-align: left;
+    }
+    .header img {
+      width: 100px;
+      height: 100px;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <div>
+        <h1>Regina McMichael</h1>
+        <p class="title">President, The Learning Factory</p>
+        <p class="contact">
+          <a href="tel:+18646074133">864-607-4133</a>
+          <span class="sep">&bull;</span>
+          <a href="mailto:regina.mcmichael@gmail.com">regina.mcmichael@gmail.com</a>
+        </p>
+      </div>
+    </div>
+
+    <hr>
+
+    <ul>
+      <li>
+        <strong>Training Development &amp; Delivery.</strong> Design and deliver instructor-led and virtual safety and leadership training for general contractors, subcontractors, and trade associations, aligned to IACET standards and ANSI/ASSP Z490.1; author of <em>The Safety Training Ninja&copy;</em> and more than 100 published articles, manuals, and video-based learning products.
+      </li>
+      <li>
+        <strong>Safety Culture Analysis &amp; Improvement.</strong> Assess client safety cultures and guide the shift from compliance-driven programs to human performance&ndash;based systems; built &ldquo;People Not Policy,&rdquo; a program helping construction supers, PMs, foremen, and crews replace blame-based responses with systems thinking, and coach investigation teams toward HOP-based analysis.
+      </li>
+      <li>
+        <strong>Inspirational Speaking.</strong> Deliver keynote and seminar programs for national conferences including the National Safety Council and ASSP, translating personal and field experience into practical, human-centered safety messaging; sessions recognized among NSC&rsquo;s Top Ten.
+      </li>
+      <li>
+        <strong>AI for Safety Professionals.</strong> Develop and deliver AI-literacy training for the safety profession &mdash; practical prompting frameworks, ethical-use guidance, and hands-on curriculum helping safety pros apply AI tools to their own work responsibly and effectively.
+      </li>
+      <li>
+        <strong>Coaching &amp; Mentoring.</strong> Coach safety professionals and supervisory staff on communication, influence, and leadership skills to build EHS credibility with senior leadership.
+      </li>
+    </ul>
+  </div>
+</body>
+</html>
